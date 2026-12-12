@@ -45,7 +45,7 @@ export const CH=[
 {y:'2026',tab:'會找事做',h:['你離開了，','它還在工作'],
  lead:'2026 年秋天，一種叫「常駐代理」的 AI 助手接連登場：Meta 的 Muse、OpenAI 的 dots、Anthropic 的 Claude Duet。它們在雲端有自己的電腦。你授權之後，關掉 App 它也繼續看信、查資料，覺得有事才來找你。',
  room:'椅子空了，機櫃的燈還亮著。桌上那顆按鈕是留給你的：寄信和付款之前，它要等你點頭。',
- ev:[['2026-01-30','開源代理 OpenClaw 爆紅並定名','claw'],['2026-09-08','Meta Muse 在美國推出','muse'],['2026-09-29','ChatGPT dots 發表','dots'],['2026-12-10','Claude Duet 正式推出','duet']],
+ ev:[['2026-01-30','開源代理 OpenClaw 爆紅並定名','claw'],['2026-09-08','Meta Muse 在美國推出','muse'],['2026-09-29','ChatGPT dots 發表','dots'],['2026-12-10','Muse 在台灣上線','musetw'],['2026-12-10','Claude Duet 正式推出','duet']],
  can:'它在信箱看到航班延誤的通知，發現你會趕不上轉乘，於是先找好替代班次，擬好改票內容，再來問你。',cant:'按下同意。還有決定它能看哪些信箱、能花多少錢。',
  days:[[24,'代理與權限'],[27,'主動式 AI']],
  screen:[['act','08:12 讀到航班延誤通知，轉乘時間不足'],['act','08:14 找到 2 個替代班次，已擬好改票內容'],['ai','你 5 日的航班會晚 2 小時，趕不上轉乘。建議改搭 11:40，不用補差價。要改嗎？']]}
@@ -54,13 +54,13 @@ export const CH=[
 /* 三個常駐代理：依發表日期排列，每列三格對等 */
 export const AG=['Muse','dots','Claude Duet'],AGS=['Meta','OpenAI（ChatGPT 裡的功能，很多人叫它 GPT dot）','Anthropic'];
 export const TABLE=[
-['第一次推出',['2026-09-08，先在美國，之後擴到其他國家','2026-09-29','2026-10-21 先在美國測試，12-10 正式推出']],
-['台灣能不能用',['官方頁面沒有列出台灣，無法確認','dots 頁面沒有列出台灣，只寫「支援地區」；ChatGPT 本身支援台灣','官方支援清單列有台灣']],
-['要付多少',['官方說一般用途免費，另有訂閱；訂閱價格查無','包含在 Plus（每月 20 美元）與 Pro；免費版沒有','包含在 Pro（美國月繳 20 美元）、Max、Ultra、Team；免費版沒有']],
+['第一次推出',['2026-09-08，先在美國','2026-09-29','2026-10-21 先在美國測試，12-10 正式推出']],
+['台灣能不能用',['可以。2026-12-10 在台灣上線，手機 App 和 muse.ai 都能用，限 18 歲以上','dots 頁面沒有列出台灣，只寫「支援地區」；ChatGPT 本身支援台灣','可以。官方支援清單列有台灣，12-10 起開放']],
+['要付多少',['多數日常功能免費；用量大可訂閱，每月新台幣 650 元或 3,300 元','包含在 Plus（每月 20 美元）與 Pro；免費版沒有','包含在 Pro（美國月繳 20 美元）、Max、Ultra、Team；免費版沒有']],
 ['你不在時',['關掉 App 後繼續工作','兩次對話之間繼續工作，官方說可全天候進行','關掉 App 後繼續工作']],
 ['什麼事會先問你',['寄信、購物前；另有一個叫 Sentinel 的程式，檢查每個對外動作','可自訂哪些動作放行、要問、禁止；改密碼這類事一定由你做','寄信、付款前；付款就算設了規則也會問']]
 ];
-export const AGSRC=[['muse'],['dots','dotshelp','sup'],['duet','duethelp']];
+export const AGSRC=[['muse','musetw','museudn'],['dots','dotshelp','sup'],['duet','duethelp']];
 
 export const RISK=[
 ['授權會一直有效','你今天讓它看信箱，它明天、下個月都還看得到。關掉視窗或通知，不等於停止工作。用不到的連線要自己去撤掉。'],
@@ -92,6 +92,8 @@ task:['TechCrunch：ChatGPT 排程任務','https://techcrunch.com/2025/01/14/cha
 mon:['OpenAI：Scheduled tasks in ChatGPT','https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt'],
 claw:['TechCrunch：OpenClaw','https://techcrunch.com/2026/01/30/openclaws-ai-assistants-are-now-building-their-own-social-network'],
 muse:['Meta：Introducing Muse','https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/'],
+musetw:['iThome：Muse 在臺灣上線','https://www.ithome.com.tw/news/181196'],
+museudn:['聯合新聞網：Muse 台灣上線與收費','https://udn.com/news/story/7266/9931240'],
 dots:['OpenAI：Introducing dots','https://openai.com/index/introducing-dots/'],
 dotshelp:['OpenAI：dot 使用說明','https://help.openai.com/en/articles/20001530-getting-started-with-your-dot'],
 sup:['OpenAI：ChatGPT 支援地區','https://help.openai.com/en/articles/7947663-chatgpt-supported-countries'],

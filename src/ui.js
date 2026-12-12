@@ -21,7 +21,7 @@ const showPick=()=>{$$('#years button').forEach((b,i)=>b.setAttribute('aria-pres
 bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick=+b.dataset.i;showPick();track()}});showPick();
 
 /* ---------- 下半部 ---------- */
-$('#agents').innerHTML=`<thead><tr><th scope="col"><span class="vh">項目</span></th>${AG.map((a,i)=>`<th scope="col">${a}<small>${AGS[i]}</small></th>`).join('')}</tr></thead><tbody>${TABLE.map(r=>`<tr><th scope="row">${r[0]}</th>${r[1].map((c,i)=>`<td data-n="${AG[i]}">${c}</td>`).join('')}</tr>`).join('')}<tr><th scope="row">官方說明</th>${AGSRC.map((l,i)=>`<td data-n="${AG[i]}">${l.map(link).join('<br>')}</td>`).join('')}</tr></tbody>`;
+$('#agents').innerHTML=`<thead><tr><th scope="col"><span class="vh">項目</span></th>${AG.map((a,i)=>`<th scope="col">${a}<small>${AGS[i]}</small></th>`).join('')}</tr></thead><tbody>${TABLE.map(r=>`<tr><th scope="row">${r[0]}</th>${r[1].map((c,i)=>`<td data-n="${AG[i]}">${c}</td>`).join('')}</tr>`).join('')}<tr><th scope="row">資料出處</th>${AGSRC.map((l,i)=>`<td data-n="${AG[i]}">${l.map(link).join('<br>')}</td>`).join('')}</tr></tbody>`;
 $('#risk').innerHTML=RISK.map(r=>`<li><h3>${r[0]}</h3><p>${r[1]}</p></li>`).join('');
 $('#start').innerHTML=START.map(s=>`<li><a href="${DAY(s[1])}"><span class="if">${s[0]}</span><b>第 <span class="num">${s[1]}</span> 天　${s[2]}</b><span>${s[3]}</span></a></li>`).join('');
 $('#src').innerHTML=Object.keys(SRC).map(k=>`<li>${link(k)}</li>`).join('');
