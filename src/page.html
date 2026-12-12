@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 這四年學會的六件事</title>
+<meta name="description" content="一間會長大的 3D 工作室，帶你看 AI 從 2022 年的 ChatGPT，走到 2026 年的 dots、Muse 和 Claude Duet。每一章都接到 28 天 AI 入門課程。">
+<meta name="theme-color" content="#0f1a18">
+<meta property="og:title" content="AI 這四年學會的六件事">
+<meta property="og:description" content="同一張機票，交給六個時期的 AI 去改，看它們各自做到哪一步。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tongxiaooppo-boop.github.io/ai-story/">
+<meta property="og:image" content="https://tongxiaooppo-boop.github.io/ai-story/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1a18'/%3E%3Cpath d='M8 12h16l-3-6H11z' fill='%237fa596'/%3E%3Ccircle cx='16' cy='14' r='3' fill='%23ffb43c'/%3E%3Cpath d='M4 25h24v3H4z' fill='%23c79a4b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<main>
+<div class="show">
+  <div class="stage" id="stage"><canvas id="gl" role="img" aria-label="一間工作室。隨著章節往下，桌邊陸續多出鏡頭、麥克風、齒輪櫃、機械手臂、時鐘和機櫃，窗外從清晨走到深夜。"></canvas><p class="badge" id="badge" aria-hidden="true"></p><nav id="nav" aria-label="章節"></nav></div>
+  <div class="steps">
+    <section class="step" data-lv="6" data-shot="hero" id="top">
+      <h1><span class="nb">AI 這四年</span><span class="nb">學會的六件事</span></h1>
+      <p class="lead">2022 年底，你問一句，它答一句。現在你可以讓它整夜替你看信、查資料。往下捲，看這間工作室怎麼一件一件長成現在的樣子，也看每個時期的 AI 幫你改機票，能做到哪一步。</p>
+      <p><a class="cta" href="#ch1">回到 2022 年</a></p>
+    </section>
+    <div id="chapters"></div>
+    <section class="step" data-lv="6" data-shot="wide" id="compare">
+      <h2><span class="nb">同一張機票，</span><span class="nb">換你挑年份</span></h2>
+      <div class="years" id="years"></div>
+      <div id="pick" aria-live="polite"></div>
+      <p class="small">這是幫助理解的示範情境，航班與金額都是虛構的。實際能做到哪裡，依產品、方案和設定而定。</p>
+    </section>
+  </div>
+</div>
+
+<section class="band" id="agents-band"><div class="in">
+  <h2><span class="nb">這一波的三個代表，</span><span class="nb">差在哪裡</span></h2>
+  <p>這三個都是常駐代理：在雲端有自己的電腦，你離開後還能繼續做事的 AI 助手。依推出日期排列，資料查於 2026 年 12 月 12 日，價格和開放地區變動很快，付費前請再看一次官方頁面。</p>
+  <table id="agents"></table>
+</div></section>
+
+<section class="band dark"><div class="in">
+  <h2><span class="nb">把鑰匙交給它之前，</span><span class="nb">先知道三件事</span></h2>
+  <ul class="risk" id="risk"></ul>
+</div></section>
+
+<section class="band" id="begin"><div class="in">
+  <h2>你可以從這一天開始</h2>
+  <p>「28 天 AI 入門」是免費的中文課程，一天一個主題。挑最像你的那一行，直接從那天開始。</p>
+  <ul class="start" id="start"></ul>
+</div></section>
+
+<footer class="band dark foot"><div class="in">
+  <p>本頁由 Anthropic 的 AI 模型 Claude 協助製作。Anthropic 是文中 Claude、Claude Code 和 Claude Duet 的開發商，與 OpenAI、Meta、DeepSeek 有競爭關係。三個常駐代理的比較用同一組問題、只寫官方頁面查得到的內容，查不到就寫查無。</p>
+  <p>章節依能力排列，不完全照時間先後。使用者 1 億的數字來自維基百科整理。</p>
+  <h2 class="sub">資料來源</h2>
+  <ul class="src" id="src"></ul>
+</div></footer>
+</main>
+<script>/*JS*/</script>
+</body>
+</html>
